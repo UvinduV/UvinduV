@@ -32,36 +32,10 @@
 
 ---
 
-### 💼 Technologies & Tools
+### 💻 Technologies & Tools
 
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,go" />
-</p>
-
-**Frontend Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,redux,reactnative,html,css,tailwind" />
-</p>
-
-**Backend Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=go,nodejs,express,spring" />
-</p>
-
-**Database & Cloud**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,docker,aws,gcp" />
-</p>
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,linux,vscode" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,nextjs,react,ts,js,python,java,nodejs,spring,tailwind,mongodb,mysql,firebase,docker,aws,gcp,git,github,postman,linux&perline=10" />
 </p>
 
 ---
