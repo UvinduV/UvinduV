@@ -50,23 +50,25 @@
 
 ---
 
+
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=uvinduv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uvinduv&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=uvinduv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uvinduv&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=uvinduv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="130" src="https://github-readme-streak-stats.herokuapp.com/?user=uvinduv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
 
 ---
 
 ### 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/uvindu_weerasinghe">
+  <a href="https://www.linkedin.com/in/sanketh-weerasinghe-793916283/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://medium.com/@uvindusanketh470">
